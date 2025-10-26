@@ -1,0 +1,274 @@
+div{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+}
+.bcr1 {
+    background-image: url(3f4a765bca934378e2231983810622aefdcadbe6.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 80vh;
+    position: relative;
+}
+.tepaq1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+.cof {
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.ortaqq1 {
+    display: flex;
+    gap: 25px;
+}
+
+.ortaqq1 div {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.ortaqq1 div:hover {
+    color: #e6b980;
+}
+
+.serach {
+    width: 25px;
+    cursor: pointer;
+}
+
+.tyzvs1 {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+}
+
+.welc {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.bigt1 {
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.lrm1 {
+    font-size: 14px;
+    color: #ffffff;
+}
+.drink {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 40px;
+    background-color: #d6d3cf;
+    text-align: center;
+}
+
+.drink img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.drink yozuv  {
+    text-align: center;
+    color: #4a3c32;
+    font-weight: 500;
+}
+
+.drink  {
+    margin-top: 0px;
+    font-size: 14px;
+}
+body{
+    text-align: center;
+    margin: 20px 0;
+    font-size: 18px;
+    color: #4a3c32;
+    font-weight: bold;
+}
+.coffee-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    background-color: #f5f3ef;
+    padding: 40px 60px;
+    text-align: center;
+}
+
+.coffee-card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    width: 220px;
+    transition: transform 0.3s ease;
+}
+
+.coffee-card:hover {
+    transform: translateY(-5px);
+}
+
+.coffee-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.coffee-card h3 {
+    font-size: 18px;
+    color: #3e2b23;
+    margin-top: 10px;
+}
+
+.coffee-card p {
+    font-size: 13px;
+    color: #555;
+    margin: 8px 15px;
+}
+
+.price {
+    font-weight: bold;
+    color: #5c4033;
+    margin: 10px 0;
+}
+
+.order-btn {
+    background-color: #4a2c2a;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.order-btn:hover {
+    background-color: #c79a6a;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #2c2c2c;
+}
+.testimonials {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff;
+}
+.testimonials h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+.subtitle {
+    color: #7a7a7a;
+    margin-bottom: 40px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background: #f5f5f5;
+    border-radius: 10px;
+    padding: 20px;
+    width: 280px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.profile img {
+    border-radius: 50%;
+}
+.stars {
+    color: gold;
+    margin-top: 10px;
+}
+.subscribe {
+    background: #f2e4d3;
+    text-align: center;
+    padding: 50px 20px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/45/Coffee_beans.jpg');
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: multiply;
+}
+.subscribe h3 {
+    font-size: 24px;
+    color: #20160f;
+}
+.subscribe p {
+    margin: 10px 0 20px;
+    color: #3a2a1c;
+}
+.subscribe-box {
+    display: inline-flex;
+    gap: 10px;
+}
+.subscribe-box input {
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    width: 220px;
+}
+.subscribe-box button {
+    padding: 10px 20px;
+    border: none;
+    background: #20160f;
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.subscribe-box button:hover {
+    background: #3a2a1c;
+}
+.footer {
+    background: #20160f;
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 40px 20px;
+}
+.footer-section {
+    min-width: 150px;
+    margin: 10px;
+}
+
+.footer-section h4 {
+    color: #d1a374;
+    margin-bottom: 10px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.footer-section p {
+    margin: 5px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-section {
+    text-decoration: underline;
+}
